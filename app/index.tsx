@@ -29,9 +29,6 @@ export default function HomeScreen() {
     tasks,
     loading,
     addTask,
-    updateTask,
-    deleteTask,
-    toggleComplete,
     getTaskCountByQuadrant,
     searchQuery,
     setSearchQuery,
@@ -57,8 +54,6 @@ export default function HomeScreen() {
     }
     setShowSearch(!showSearch);
   };
-
-  const displayTasks = searchQuery.trim() ? searchResults || [] : tasks;
 
   if (loading) {
     return (

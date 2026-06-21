@@ -10,7 +10,7 @@ import {
 import { Swipeable } from 'react-native-gesture-handler';
 import { Feather } from '@expo/vector-icons';
 import { Task } from '../types';
-import { Typography, BorderRadius, Spacing, Shadows } from '../constants/theme';
+import { Typography, Spacing } from '../constants/theme';
 
 interface TaskItemProps {
   task: Task;

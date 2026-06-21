@@ -1,5 +1,5 @@
 import React, { useRef } from 'react';
-import { Pressable, StyleSheet, useColorScheme } from 'react-native';
+import { Pressable, StyleSheet } from 'react-native';
 import { Feather } from '@expo/vector-icons';
 import Animated, {
   useAnimatedStyle,
@@ -10,24 +10,17 @@ import { Shadows, BorderRadius, Spacing } from '../constants/theme';
 
 interface FloatingActionButtonProps {
   onPress: () => void;
-  icon?: keyof typeof FeatherIcons;
+  icon?: 'plus' | 'edit-3';
   color?: string;
 }
 
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
-
-const FeatherIcons = {
-  plus: 'plus',
-  edit: 'edit-3',
-} as const;
 
 export function FloatingActionButton({
   onPress,
   icon = 'plus',
   color,
 }: FloatingActionButtonProps) {
-  const colorScheme = useColorScheme();
-  const isDark = colorScheme === 'dark';
   const scale = useSharedValue(1);
   const lastTap = useRef(0);
 

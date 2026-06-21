@@ -13,7 +13,6 @@ import {
   BorderRadius,
   Shadows,
   Spacing,
-  QuadrantColors,
   QuadrantColorsLight,
 } from '../constants/theme';
 

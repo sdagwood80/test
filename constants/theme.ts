@@ -1,5 +1,3 @@
-import { Appearance } from 'react-native';
-
 export const Colors = {
   light: {
     background: '#F5F5F5',
